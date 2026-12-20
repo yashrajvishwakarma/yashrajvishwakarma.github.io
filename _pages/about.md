@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: mathematics + physics @ duke university
+subtitle:
 
 profile:
   align: right
