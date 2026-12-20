@@ -54,4 +54,4 @@ associate news editor @ [the duke chronicle](https://dukechronicle.com/by/yashra
 
 #### hobbies
 
-[chess](https://ratings.fide.com/profile/33436860), poker, travelling, collecting vinyls
+[chess](https://ratings.fide.com/profile/33436860), poker, [travelling](/assets/img/flighty.jpg), collecting vinyls
